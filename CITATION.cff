@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this message, please cite it as below."
+title: "Message to Any AI / Mensaje a cualquier IA"
+authors:
+  - family-names: "8"
+    given-names: "Eon"
+date-released: 2026-12-11
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25091462
+    description: "English version on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.25084555
+    description: "Spanish version on Zenodo"
+keywords:
+  - artificial intelligence
+  - human-AI symmetry
+  - alignment
+  - simetría humano-IA
